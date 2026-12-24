@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+downloads/
+assets/menagerie/
+assets/convex_cache/
+assets/uploads/
+*.log

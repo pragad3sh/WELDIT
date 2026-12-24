@@ -1,0 +1,11 @@
+numpy==2.4.6
+scipy==1.17.1
+trimesh==5.2.5
+mujoco==4.2.0
+open3d==0.20.0
+coacd==1.0.14
+PySide6==6.12.1
+pyvistaqt==0.14.2
+pytest==9.2.0
+PyYAML==6.0.5
+Pillow==13.0.0

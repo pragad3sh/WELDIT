@@ -1,0 +1,2 @@
+# Optional: install this to convert user-supplied STEP files to STL meshes.
+cadquery-ocp==8.0.1.1.0

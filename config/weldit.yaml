@@ -1,0 +1,375 @@
+robot:
+  model: ur10e
+  menagerie_dir: assets/menagerie
+  base_pose_world:
+  - 0.5
+  - 0
+  - 0.45
+  stand_radius_m: 0.22
+  stand_height_m: 0.45
+  stand_top_radius_m: 0.245
+  stand_top_thickness_m: 0.02
+table:
+  normal_world: [0.0, 0.0, 1.0]
+  size_m:
+  - 1.2
+  - 0.8
+  height_m: 0.75
+  center_world_m:
+  - -0.45
+  - 0.0
+  - 0.75
+  usable_zone_world_m:
+    x:
+    - -0.7
+    - -0.3
+    y:
+    - -0.15
+    - 0.15
+    z:
+    - 0.75
+    - 0.75
+parts:
+  min_size_m: 0.05
+  max_size_m: 0.4
+workpieces:
+  minimum_gap_m: 0.04
+  random_placement_attempts: 300
+startup_setup:
+  catalog_parts: [t_joint, l_bracket, box_hole]
+  max_workpieces: 12
+drawing:
+  active_snap_modes_default: []
+  hover_interval_ms: 30
+  hover_marker_radius_m: 0.0025
+  hover_marker_color_rgb: [0.2, 0.95, 0.96]
+  point_spacing_m: 0.01
+  surface_snap_tolerance_m: 0.008
+  snap_tolerance_m: 0.008
+  grid_spacing_m: 0.01
+  ortho_enabled: false
+  polar_enabled: false
+  polar_increment_deg: 15.0
+  spline_samples_per_segment: 8
+  edge_trace_feature_angle_deg: 25.0
+  fillet_samples_per_corner: 7
+  sketch_grid_half_extent_m: 0.25
+  sketch_grid_color_rgb: [0.32, 0.48, 0.57]
+  seam_layer_default: weld
+  modification_default_distance_m: 0.01
+  modification_default_angle_deg: 15.0
+weld:
+  work_angle_deg: 0.0
+  travel_angle_deg: 0.0
+  ctwd_m: 0.018
+  arc_length_m: 0.002
+  arc_length_range_m: [0.0, 0.003]
+  wire_stickout_m: 0.016
+  speed_m_s: 0.005
+  travel_direction: push
+torch:
+  mount_pos_m:
+  - 0.0
+  - 0.077
+  - 0.0
+  mesh_path: assets/torch/demo_torch.stl
+  demo_mesh:
+    handle_start_local_m: [0.0, 0.0, 0.015]
+    handle_end_local_m: [0.0, 0.0, 0.175]
+    handle_radius_m: 0.034
+    grip_collar_start_local_m: [0.0, 0.0, 0.145]
+    grip_collar_end_local_m: [0.0, 0.0, 0.210]
+    grip_collar_radius_m: 0.030
+    neck_centerline_local_m:
+    - [0.0, 0.0, 0.190]
+    - [0.0, 0.004, 0.235]
+    - [0.0, 0.018, 0.272]
+    - [0.0, 0.043, 0.307]
+    - [0.0, 0.067, 0.337]
+    neck_radius_m: 0.014
+    nozzle_backoff_m: 0.045
+    nozzle_radius_m: 0.016
+    nozzle_collar_length_m: 0.010
+    nozzle_collar_radius_m: 0.020
+  # Functional points use the local mig_torch body frame, in meters.
+  # The demo visual is separate from the configured functional reference points.
+  nozzle_end_local_m: [0.000200000, 0.109600000, 0.374200000]
+  tcp_axis_body_local: [-0.008947494, 0.688957006, 0.724746981]
+  nozzle_to_wire_m: 0.022352628
+  wire_tip_local_m: [0.000000000, 0.125000000, 0.390400000]
+  tcp_local_m: [0.000000000, 0.125000000, 0.390400000]
+  contact_tip_local_m: [0.000143160, 0.113976688, 0.378804048]
+  nozzle_collision_radius_m: 0.006
+  nozzle_collision_length_m: 0.022
+  wire_tip_marker_radius_m: 0.002
+  collision_grip_radius_m: 0.038
+  collision_grip_half_length_m: 0.05
+  collision_grip_center_local_m:
+  - 0.0
+  - 0.02
+  - 0.05
+  collision_shaft_radius_m: 0.01
+  collision_shaft_segments_local_m:
+  - - 0.0
+    - 0.025
+    - 0.12
+    - -0.02
+    - 0.0
+    - 0.2
+  - - -0.02
+    - 0.0
+    - 0.2
+    - 0.0
+    - 0.01
+    - 0.25
+  - - 0.0
+    - 0.01
+    - 0.25
+    - 0.0
+    - 0.03
+    - 0.29
+  - - 0.0
+    - 0.03
+    - 0.29
+    - 0.0
+    - 0.07
+    - 0.335
+  - - 0.0
+    - 0.07
+    - 0.335
+    - 0.0
+    - 0.111168
+    - 0.357200
+camera:
+  resolution:
+  - 640
+  - 480
+  fovy_deg: 55
+  position_world_m:
+  - -1.15
+  - -0.65
+  - 2.2
+  target_world_m:
+  - -0.45
+  - 0.0
+  - 0.75
+  second_view:
+    position_world_m:
+    - 0.15
+    - 0.65
+    - 2.2
+    target_world_m:
+    - -0.45
+    - 0.0
+    - 0.75
+  noise_std_m: 0.002
+  table_crop_margin_m: 0.02
+  table_plane_margin_m: 0.005
+  depth_display_margin_m: 0.005
+  exclude_robot_from_point_cloud: true
+  selection_min_height_m: 0.755
+  selection_cluster_eps_m: 0.12
+  selection_min_samples: 8
+  selection_match_max_distance_m: 0.15
+  noise_distance_factor: 0.001
+  dropout_probability: 0.01
+presentation:
+  resolution:
+  - 1280
+  - 960
+  table_leg_half_width_m: 0.035
+  table_leg_inset_m: 0.1
+  camera_target_m:
+  - -0.25
+  - 0
+  - 0.65
+  camera_distance_m: 2.8
+  camera_azimuth_deg: 110
+  camera_elevation_deg: -25
+  review_joint_angles_rad:
+  - 2.33673179044297
+  - -1.3608555606024015
+  - -0.9996553989847206
+  - -0.6125844180338311
+  - 2.8566542731138913
+  - -0.9251003086941614
+planner:
+  roll_samples_deg:
+  - -90
+  - -45
+  - 0
+  - 45
+  - 90
+  roll_coarse_samples_deg:
+  - -90
+  - 0
+  - 90
+  roll_refine_offsets_deg:
+  - -45
+  - 45
+  roll_refine_snap_tolerance_deg: 25.0
+  work_angle_samples_deg:
+  - -15
+  - 0
+  - 15
+  travel_angle_samples_deg:
+  - 0
+  - 15
+  position_tolerance_m: 0.003
+  angle_tolerance_deg: 3.0
+  edge_samples: 10
+  approach_distance_m: 0.08
+  rrt_step_rad: 0.25
+  rrt_max_iterations: 2000
+  rrt_seed: 7
+  ik_seeds_rad:
+  - - 0.0
+    - -1.2
+    - 1.2
+    - -1.57
+    - -1.57
+    - 0.0
+  - - 0.0
+    - -1.57
+    - 1.2
+    - -1.57
+    - 1.57
+    - 0.0
+  swept_max_joint_step_rad: 0.05
+  max_joint_jump_rad: 0.5
+  trajectory_dt_s: 0.02
+  playback_joint_speed_rad_s: 0.8
+  tcp_path_tolerance_m: 0.003
+  ik_polish_position_tolerance_m: 0.0001
+  ik_polish_angle_tolerance_deg: 0.05
+  ik_polish_max_iterations: 500
+  worker_count: 1
+ui:
+  sketch_workspace_mode: separate
+  path_sample_spacing_m: 0.01
+  surface_snap_tolerance_m: 0.008
+  corner_bisector_threshold_deg: 25.0
+  picker_tolerance: 0.0005
+  click_drag_threshold_px: 5
+  point_cloud_pick_radius_px: 14
+  tcp_adjustment_limit_mm: 500.0
+  tcp_adjustment_step_mm: 0.1
+  sync_robot_frame_axis_length_m: 0.12
+  sync_part_frame_axis_length_m: 0.08
+  reorientation_limit_deg: 180.0
+  reorientation_step_deg: 1.0
+  tcp_gizmo_size: 0.12
+  tcp_gizmo_handle_size: 0.012
+  viewport_frame_interval_ms: 16
+  playback_speed_default: 1.0
+  instance_color_rgb: [0.36, 0.60, 0.70]
+  hover_color_rgb: [0.10, 0.78, 0.95]
+  selected_color_rgb: [1.0, 0.62, 0.12]
+  dimmed_instance_opacity: 0.72
+  workpiece_color_rgb: [0.60, 0.62, 0.64]
+  workpiece_opacity: 0.76
+  seam_path_color_rgb: [0.98, 0.72, 0.12]
+  seam_path_line_width: 5
+  selected_seam_line_width: 7
+  seam_layer_colors_rgb:
+    weld: [0.98, 0.72, 0.12]
+    root: [0.95, 0.36, 0.20]
+    cosmetic: [0.42, 0.80, 0.55]
+    default: [0.98, 0.72, 0.12]
+  planned_tcp_color_rgb: [0.10, 0.72, 0.92]
+  approach_path_color_rgb: [0.65, 0.43, 0.78]
+  tcp_path_line_width: 4
+  seam_surface_tolerance_m: 0.0005
+  viewport_lighting:
+    ambient: 0.38
+    diffuse: 0.62
+    specular: 0.16
+  viewport_scene_colors:
+    ground: [0.82, 0.87, 0.90]
+    weld_table: [0.28, 0.36, 0.43]
+    table_leg: [0.14, 0.20, 0.25]
+    robot_pedestal: [0.12, 0.24, 0.33]
+    robot_pedestal_top: [0.24, 0.38, 0.47]
+  camera_frustum_color_rgb: [0.62, 0.74, 0.80]
+  camera_frustum_line_width: 1.0
+  manual_pose_limits:
+    x: [-1500, 1500]
+    y: [-1000, 1000]
+    z: [-500, 1500]
+    rx: [-180, 180]
+    ry: [-180, 180]
+    rz: [-180, 180]
+cad:
+  default_stl_units: m
+registration:
+  min_points: 100
+  cluster_eps_m: 0.025
+  multi_cluster_min_overlap_fraction: 0.7
+  design_score_margin: 0.1
+  pose_ranking_mode: overlap_first
+  pose_score_margin: 0.05
+  pose_translation_separation_m: 0.015
+  pose_rotation_separation_deg: 12.0
+  pose_ambiguity_margin_values:
+  - 0.0
+  - 0.025
+  - 0.05
+  - 0.075
+  - 0.1
+  design_score_weights:
+    observed_overlap: 0.35
+    model_support: 0.25
+    visible_surface: 0.25
+    empty_space_fit: 0.15
+  surface_consistency_tolerance_m: 0.012
+  max_missing_visible_surface_fraction: 0.25
+  max_scan_empty_space_fraction: 0.25
+  surface_render_padding_px: 2
+  surface_pixel_radius: 1
+  surface_samples: 12000
+  voxel_size_m: 0.012
+  feature_radius_m: 0.06
+  icp_distance_m: 0.02
+  icp_iterations: 50
+  tilted_seed_angles_deg:
+  - 45
+  - 75
+  global_rotation_starts: 80
+  global_translation_radius_m: 0.12
+  ransac_iterations: 10000
+  hypothesis_count: 12
+  random_seed: 7
+  overlap_distance_m: 0.005
+  minimum_overlap_fraction: 0.3
+  minimum_visible_model_support: 0.4
+  strong_overlap_fraction: 0.7
+  minimum_model_support_for_strong_overlap: 0.4
+  candidate_translation_separation_m: 0.02
+  candidate_rotation_separation_deg: 20
+  symmetry_scan_step_deg: 10
+  symmetry_tolerance_m: 0.0025
+  symmetry_match_fraction: 0.9
+  symmetry_exact_tolerance_m: 0.000001
+  symmetry_exact_match_fraction: 1.0
+  symmetry_pose_translation_tolerance_m: 0.005
+  symmetry_pose_rotation_tolerance_deg: 3.0
+  candidate_low_score_threshold: 0.60
+  robot_axis_length_m: 0.15
+  evaluation_trials: 50
+  evaluation_noise_levels_m:
+  - 0.002
+  - 0.005
+  evaluation_position_tolerance_m: 0.015
+  evaluation_rotation_tolerance_deg: 12.0
+  evaluation_margin_values:
+  - 0.0
+  - 0.025
+  - 0.05
+  - 0.075
+  - 0.1
+  - 0.15
+  - 0.2
+  - 0.3
+  - 0.4
+  hypothesis_preselect_distance_m: 0.06
+  partial_scan_hypothesis_count: 48
